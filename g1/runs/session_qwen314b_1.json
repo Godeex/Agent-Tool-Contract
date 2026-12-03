@@ -1,0 +1,26 @@
+{
+  "run": "1",
+  "model": "qwen3:14b",
+  "llm_prim": {
+    "accuracy": 0.075,
+    "fnir": 0.925,
+    "overclaim": 0.1,
+    "per_attr": {
+      "unit": 0.2,
+      "effect": 0.1,
+      "idem": 0.0,
+      "missing": 0.0
+    }
+  },
+  "cap_llm": {
+    "accuracy": 0.475,
+    "fnir": 0.525,
+    "overclaim": 0.0,
+    "per_attr": {
+      "unit": 0.5,
+      "effect": 1.0,
+      "idem": 0.0,
+      "missing": 0.4
+    }
+  }
+}

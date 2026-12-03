@@ -1,0 +1,13 @@
+{
+  "run": "2",
+  "mode": "norepeat",
+  "accuracy": 0.475,
+  "fnir": 0.525,
+  "overclaim": 0.0,
+  "per_attr": {
+    "unit": 0.6,
+    "effect": 0.3,
+    "idem": 0.0,
+    "missing": 1.0
+  }
+}

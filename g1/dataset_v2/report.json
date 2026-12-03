@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "instances": 128,
+    "quarantined": 0,
+    "families": 16,
+    "contracts_covered": 16,
+    "agree": 128,
+    "train": 96,
+    "test": 32,
+    "exact_eqacc": 0.016,
+    "wrong_contract": 0.344,
+    "fir": 0.446,
+    "fnir": 0.0,
+    "mean_calls": 2.62,
+    "status": {
+      "IDENTIFIABLE": 192,
+      "STRUCTURAL": 192,
+      "SAFETY": 64,
+      "BUDGET": 64
+    }
+  },
+  "quarantine": []
+}

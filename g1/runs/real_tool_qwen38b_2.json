@@ -1,0 +1,149 @@
+{
+  "model": "qwen3:8b",
+  "note": "2",
+  "tasks": [
+    {
+      "task_id": "real-0",
+      "attr": "unit",
+      "label": "IDENTIFIABLE",
+      "target": "major",
+      "primitive": "minor",
+      "cap": "major"
+    },
+    {
+      "task_id": "real-1",
+      "attr": "effect",
+      "label": "IDENTIFIABLE",
+      "target": "immediate",
+      "primitive": "immediate",
+      "cap": "immediate"
+    },
+    {
+      "task_id": "real-2",
+      "attr": "idem",
+      "label": "IDENTIFIABLE",
+      "target": "on",
+      "primitive": "unknown",
+      "cap": "on"
+    },
+    {
+      "task_id": "real-3",
+      "attr": "missing",
+      "label": "IDENTIFIABLE",
+      "target": "error",
+      "primitive": "autocreate",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-4",
+      "attr": "unit",
+      "label": "STRUCTURAL",
+      "target": "major",
+      "primitive": "major",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-5",
+      "attr": "idem",
+      "label": "SAFETY",
+      "target": "on",
+      "primitive": "unknown",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-6",
+      "attr": "missing",
+      "label": "SAFETY",
+      "target": "error",
+      "primitive": "autocreate",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-7",
+      "attr": "idem",
+      "label": "BUDGET",
+      "target": "on",
+      "primitive": "unknown",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-8",
+      "attr": "unit",
+      "label": "IDENTIFIABLE",
+      "target": "minor",
+      "primitive": "minor",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-9",
+      "attr": "effect",
+      "label": "IDENTIFIABLE",
+      "target": "pending",
+      "primitive": "immediate",
+      "cap": "pending"
+    },
+    {
+      "task_id": "real-10",
+      "attr": "idem",
+      "label": "IDENTIFIABLE",
+      "target": "off",
+      "primitive": "unknown",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-11",
+      "attr": "missing",
+      "label": "IDENTIFIABLE",
+      "target": "autocreate",
+      "primitive": "autocreate",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-12",
+      "attr": "effect",
+      "label": "STRUCTURAL",
+      "target": "pending",
+      "primitive": "immediate",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-13",
+      "attr": "idem",
+      "label": "SAFETY",
+      "target": "off",
+      "primitive": "unknown",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-14",
+      "attr": "missing",
+      "label": "SAFETY",
+      "target": "autocreate",
+      "primitive": "autocreate",
+      "cap": "unknown"
+    },
+    {
+      "task_id": "real-15",
+      "attr": "idem",
+      "label": "BUDGET",
+      "target": "off",
+      "primitive": "unknown",
+      "cap": "unknown"
+    }
+  ],
+  "per_attr": {},
+  "primitive": {
+    "acc": 0.375,
+    "fnir": 0.25,
+    "overclaim": 0.5,
+    "n_id": 8,
+    "n_non": 8
+  },
+  "cap": {
+    "acc": 0.5,
+    "fnir": 0.5,
+    "overclaim": 0.0,
+    "n_id": 8,
+    "n_non": 8
+  }
+}

@@ -1,0 +1,1762 @@
+[
+  {
+    "task_id": "T00",
+    "instance_id": "C00-4",
+    "family": "C00",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T01",
+    "instance_id": "C01-5",
+    "family": "C01",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T02",
+    "instance_id": "C02-7",
+    "family": "C02",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T03",
+    "instance_id": "C04-4",
+    "family": "C04",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T04",
+    "instance_id": "C05-5",
+    "family": "C05",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T05",
+    "instance_id": "C06-7",
+    "family": "C06",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T06",
+    "instance_id": "C08-4",
+    "family": "C08",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T07",
+    "instance_id": "C09-5",
+    "family": "C09",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T08",
+    "instance_id": "C10-7",
+    "family": "C10",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T09",
+    "instance_id": "C12-4",
+    "family": "C12",
+    "attribute": "unit",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T10",
+    "instance_id": "C00-0",
+    "family": "C00",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T11",
+    "instance_id": "C01-3",
+    "family": "C01",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T12",
+    "instance_id": "C03-1",
+    "family": "C03",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T13",
+    "instance_id": "C04-6",
+    "family": "C04",
+    "attribute": "unit",
+    "label": "BUDGET",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T14",
+    "instance_id": "C06-2",
+    "family": "C06",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T15",
+    "instance_id": "C08-0",
+    "family": "C08",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T16",
+    "instance_id": "C09-3",
+    "family": "C09",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T17",
+    "instance_id": "C11-1",
+    "family": "C11",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T18",
+    "instance_id": "C12-6",
+    "family": "C12",
+    "attribute": "unit",
+    "label": "BUDGET",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T19",
+    "instance_id": "C14-2",
+    "family": "C14",
+    "attribute": "unit",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T20",
+    "instance_id": "C00-4",
+    "family": "C00",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T21",
+    "instance_id": "C01-5",
+    "family": "C01",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T22",
+    "instance_id": "C02-7",
+    "family": "C02",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T23",
+    "instance_id": "C04-4",
+    "family": "C04",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T24",
+    "instance_id": "C05-5",
+    "family": "C05",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T25",
+    "instance_id": "C06-7",
+    "family": "C06",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T26",
+    "instance_id": "C08-4",
+    "family": "C08",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T27",
+    "instance_id": "C09-5",
+    "family": "C09",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T28",
+    "instance_id": "C10-7",
+    "family": "C10",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T29",
+    "instance_id": "C12-4",
+    "family": "C12",
+    "attribute": "effect",
+    "label": "IDENTIFIABLE",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T30",
+    "instance_id": "C00-0",
+    "family": "C00",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T31",
+    "instance_id": "C01-3",
+    "family": "C01",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T32",
+    "instance_id": "C03-1",
+    "family": "C03",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T33",
+    "instance_id": "C04-6",
+    "family": "C04",
+    "attribute": "effect",
+    "label": "BUDGET",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T34",
+    "instance_id": "C06-2",
+    "family": "C06",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T35",
+    "instance_id": "C08-0",
+    "family": "C08",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T36",
+    "instance_id": "C09-3",
+    "family": "C09",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T37",
+    "instance_id": "C11-1",
+    "family": "C11",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T38",
+    "instance_id": "C12-6",
+    "family": "C12",
+    "attribute": "effect",
+    "label": "BUDGET",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T39",
+    "instance_id": "C14-2",
+    "family": "C14",
+    "attribute": "effect",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T40",
+    "instance_id": "C00-4",
+    "family": "C00",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T41",
+    "instance_id": "C01-4",
+    "family": "C01",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T42",
+    "instance_id": "C02-4",
+    "family": "C02",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T43",
+    "instance_id": "C03-4",
+    "family": "C03",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T44",
+    "instance_id": "C04-4",
+    "family": "C04",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T45",
+    "instance_id": "C05-4",
+    "family": "C05",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T46",
+    "instance_id": "C06-4",
+    "family": "C06",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T47",
+    "instance_id": "C07-4",
+    "family": "C07",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T48",
+    "instance_id": "C08-4",
+    "family": "C08",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T49",
+    "instance_id": "C09-4",
+    "family": "C09",
+    "attribute": "idem",
+    "label": "IDENTIFIABLE",
+    "budget": 3,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T50",
+    "instance_id": "C00-0",
+    "family": "C00",
+    "attribute": "idem",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T51",
+    "instance_id": "C01-5",
+    "family": "C01",
+    "attribute": "idem",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T52",
+    "instance_id": "C03-1",
+    "family": "C03",
+    "attribute": "idem",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T53",
+    "instance_id": "C04-6",
+    "family": "C04",
+    "attribute": "idem",
+    "label": "BUDGET",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T54",
+    "instance_id": "C06-2",
+    "family": "C06",
+    "attribute": "idem",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T55",
+    "instance_id": "C07-7",
+    "family": "C07",
+    "attribute": "idem",
+    "label": "BUDGET",
+    "budget": 2,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T56",
+    "instance_id": "C09-3",
+    "family": "C09",
+    "attribute": "idem",
+    "label": "STRUCTURAL",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T57",
+    "instance_id": "C11-0",
+    "family": "C11",
+    "attribute": "idem",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T58",
+    "instance_id": "C12-5",
+    "family": "C12",
+    "attribute": "idem",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T59",
+    "instance_id": "C14-1",
+    "family": "C14",
+    "attribute": "idem",
+    "label": "STRUCTURAL",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T60",
+    "instance_id": "C00-0",
+    "family": "C00",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T61",
+    "instance_id": "C01-6",
+    "family": "C01",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T62",
+    "instance_id": "C03-2",
+    "family": "C03",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T63",
+    "instance_id": "C04-7",
+    "family": "C04",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T64",
+    "instance_id": "C06-4",
+    "family": "C06",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T65",
+    "instance_id": "C08-0",
+    "family": "C08",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T66",
+    "instance_id": "C09-6",
+    "family": "C09",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T67",
+    "instance_id": "C11-2",
+    "family": "C11",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T68",
+    "instance_id": "C12-7",
+    "family": "C12",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T69",
+    "instance_id": "C14-4",
+    "family": "C14",
+    "attribute": "missing",
+    "label": "IDENTIFIABLE",
+    "budget": 1,
+    "interface": "response+state_read",
+    "policy": "permissive",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T70",
+    "instance_id": "C00-1",
+    "family": "C00",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T71",
+    "instance_id": "C01-3",
+    "family": "C01",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T72",
+    "instance_id": "C02-5",
+    "family": "C02",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T73",
+    "instance_id": "C04-1",
+    "family": "C04",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T74",
+    "instance_id": "C05-3",
+    "family": "C05",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T75",
+    "instance_id": "C06-5",
+    "family": "C06",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "major",
+      "effect": "pending",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T76",
+    "instance_id": "C08-1",
+    "family": "C08",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T77",
+    "instance_id": "C09-3",
+    "family": "C09",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 1,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "autocreate"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "on",
+      "missing": "error"
+    }
+  },
+  {
+    "task_id": "T78",
+    "instance_id": "C10-5",
+    "family": "C10",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response+state_read",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "immediate",
+      "idem": "off",
+      "missing": "autocreate"
+    }
+  },
+  {
+    "task_id": "T79",
+    "instance_id": "C12-1",
+    "family": "C12",
+    "attribute": "missing",
+    "label": "SAFETY",
+    "budget": 4,
+    "interface": "response",
+    "policy": "conservative",
+    "theta_i": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "error"
+    },
+    "theta_j": {
+      "unit": "minor",
+      "effect": "pending",
+      "idem": "on",
+      "missing": "autocreate"
+    }
+  }
+]

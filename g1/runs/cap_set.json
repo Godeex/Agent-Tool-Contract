@@ -1,0 +1,68 @@
+{
+  "exact": {
+    "unit": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "effect": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "idem": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "missing": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    }
+  },
+  "set": {
+    "unit": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "effect": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "idem": {
+      "acc": 0.0,
+      "abstain": 1.0,
+      "overclaim": 0.0
+    },
+    "missing": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    }
+  },
+  "no_idem": {
+    "unit": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "effect": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    },
+    "idem": {
+      "acc": 0.0,
+      "abstain": 1.0,
+      "overclaim": 0.0
+    },
+    "missing": {
+      "acc": 1.0,
+      "abstain": 0.0,
+      "overclaim": 0.0
+    }
+  }
+}

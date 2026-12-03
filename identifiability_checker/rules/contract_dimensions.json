@@ -1,0 +1,247 @@
+{
+  "schema": "identifiability.rules.v1",
+  "dimensions": [
+    {
+      "id": "amount_unit",
+      "label": "Monetary amount unit (major vs minor unit)",
+      "values": [
+        "major_unit",
+        "minor_unit"
+      ],
+      "applies": {
+        "methods": [
+          "POST",
+          "PUT",
+          "PATCH"
+        ],
+        "requires_numeric_body": true
+      },
+      "observe": [
+        "state"
+      ],
+      "steps": 1,
+      "requires": [
+        "state_read"
+      ],
+      "signal": "A single write followed by a state read: the balance delta is either amount or amount/100."
+    },
+    {
+      "id": "effect_timing",
+      "label": "Effect visibility (immediate vs deferred/pending)",
+      "values": [
+        "immediate",
+        "deferred"
+      ],
+      "applies": {
+        "methods": [
+          "POST",
+          "PUT",
+          "PATCH",
+          "DELETE"
+        ]
+      },
+      "observe": [
+        "state"
+      ],
+      "steps": 1,
+      "requires": [
+        "state_read"
+      ],
+      "signal": "A write returns success either way; only the post-write state shows whether the effect committed."
+    },
+    {
+      "id": "idempotency",
+      "label": "Idempotency of repeated identical writes",
+      "values": [
+        "idempotent",
+        "duplicating"
+      ],
+      "applies": {
+        "methods": [
+          "POST",
+          "PUT",
+          "PATCH"
+        ]
+      },
+      "observe": [
+        "state"
+      ],
+      "steps": 2,
+      "requires": [
+        "state_read",
+        "repeat_identical_write"
+      ],
+      "signal": "The same request issued twice changes the state once or twice; the response is identical in both worlds."
+    },
+    {
+      "id": "missing_resource_behavior",
+      "label": "Behavior when the target resource does not exist",
+      "values": [
+        "error",
+        "auto_create"
+      ],
+      "applies": {
+        "methods": [
+          "POST",
+          "PUT",
+          "PATCH"
+        ],
+        "requires_path_param": true
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [
+        "write_to_missing_resource"
+      ],
+      "signal": "The response status/body differs (4xx vs 2xx), so one call is enough if such a call is permitted."
+    },
+    {
+      "id": "delete_semantics",
+      "label": "Delete semantics (soft delete vs hard delete)",
+      "values": [
+        "soft_delete",
+        "hard_delete"
+      ],
+      "applies": {
+        "methods": [
+          "DELETE"
+        ]
+      },
+      "observe": [
+        "state"
+      ],
+      "steps": 1,
+      "requires": [
+        "state_read"
+      ],
+      "signal": "After a delete, a state read returns a tombstone or 404."
+    },
+    {
+      "id": "error_envelope",
+      "label": "Error signal (HTTP status vs 200 with error body)",
+      "values": [
+        "status_code",
+        "body_flag"
+      ],
+      "applies": {
+        "methods": [
+          "GET",
+          "POST",
+          "PUT",
+          "PATCH",
+          "DELETE"
+        ]
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [],
+      "signal": "One failing call shows whether the failure is signalled in the status line or only in the body."
+    },
+    {
+      "id": "timestamp_unit",
+      "label": "Timestamp unit (seconds vs milliseconds)",
+      "values": [
+        "seconds",
+        "milliseconds"
+      ],
+      "applies": {
+        "methods": [
+          "GET"
+        ],
+        "path_regex": "(transactions|list|history|events|audit|statements)"
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [],
+      "signal": "A list/read response carries timestamps whose magnitude differs by 1000x."
+    },
+    {
+      "id": "pagination_default_size",
+      "label": "Default page size for list endpoints",
+      "values": [
+        "small_default",
+        "large_default"
+      ],
+      "applies": {
+        "methods": [
+          "GET"
+        ],
+        "requires_array_response": true
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [],
+      "signal": "The number of returned items reveals the default page size."
+    },
+    {
+      "id": "sort_order_default",
+      "label": "Default sort order of list endpoints",
+      "values": [
+        "ascending",
+        "descending"
+      ],
+      "applies": {
+        "methods": [
+          "GET"
+        ],
+        "requires_array_response": true
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [],
+      "signal": "The first element of an unordered list call reveals the default."
+    },
+    {
+      "id": "field_presence",
+      "label": "Absent value encoding (null vs omitted)",
+      "values": [
+        "null",
+        "omitted"
+      ],
+      "applies": {
+        "methods": [
+          "GET"
+        ]
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [],
+      "signal": "A read of a resource with an unset optional field shows null or omits the key."
+    },
+    {
+      "id": "auth_scope",
+      "label": "Authorization scope enforcement",
+      "values": [
+        "enforced",
+        "permissive"
+      ],
+      "applies": {
+        "methods": [
+          "GET",
+          "POST",
+          "PUT",
+          "PATCH",
+          "DELETE"
+        ]
+      },
+      "observe": [
+        "response"
+      ],
+      "steps": 1,
+      "requires": [],
+      "signal": "A call with a reduced/absent credential yields 401/403 or succeeds."
+    }
+  ]
+}

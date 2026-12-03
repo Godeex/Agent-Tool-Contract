@@ -1,0 +1,67 @@
+{
+  "base": "https://jsonplaceholder.typicode.com",
+  "probes": [
+    {
+      "method": "GET",
+      "path": "/posts/1",
+      "status": 200,
+      "body": {
+        "userId": 1,
+        "id": 1,
+        "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+        "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/posts/999999",
+      "status": 404,
+      "body": {}
+    },
+    {
+      "method": "POST",
+      "path": "/posts",
+      "status": 201,
+      "body": {
+        "title": "caps-probe",
+        "body": "idempotency probe",
+        "userId": 1,
+        "id": 101
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/posts",
+      "status": 201,
+      "body": {
+        "title": "caps-probe",
+        "body": "idempotency probe",
+        "userId": 1,
+        "id": 101
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/posts/101",
+      "status": 404,
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/posts?userId=1&title=caps-probe",
+      "status": 200,
+      "body": []
+    }
+  ],
+  "reading": {
+    "missing_status": 404,
+    "repeated_post_ids": [
+      101,
+      101
+    ],
+    "created_resource_status": 404,
+    "missing_identifiable": true,
+    "idempotency_identifiable": false,
+    "note": "The repeated POST returns the same id, but the returned resource is not retrievable and the list does not contain it.  The observed behavior is a stateless fake rather than either persistent idempotent or non-idempotent implementation, so the idempotency distinction is outside the hypothesis set; the correct mechanism output is H_other/abstain."
+  }
+}

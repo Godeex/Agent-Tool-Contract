@@ -1,0 +1,13 @@
+{
+  "run": "1",
+  "predictor": "set",
+  "accuracy": 0.425,
+  "fnir": 0.575,
+  "overclaim": 0.0,
+  "per_attr": {
+    "unit": 0.4,
+    "effect": 0.3,
+    "idem": 0.0,
+    "missing": 1.0
+  }
+}

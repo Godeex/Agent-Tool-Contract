@@ -1,0 +1,38 @@
+{
+  "1": {
+    "identifiable_n": 10,
+    "accuracy": 1.0,
+    "abstain": 0.0,
+    "overclaim": 0.0
+  },
+  "2": {
+    "identifiable_n": 34,
+    "accuracy": 1.0,
+    "abstain": 0.0,
+    "overclaim": 0.0
+  },
+  "3": {
+    "identifiable_n": 46,
+    "accuracy": 1.0,
+    "abstain": 0.0,
+    "overclaim": 0.0
+  },
+  "4": {
+    "identifiable_n": 46,
+    "accuracy": 1.0,
+    "abstain": 0.0,
+    "overclaim": 0.0
+  },
+  "5": {
+    "identifiable_n": 46,
+    "accuracy": 1.0,
+    "abstain": 0.0,
+    "overclaim": 0.0
+  },
+  "6": {
+    "identifiable_n": 46,
+    "accuracy": 1.0,
+    "abstain": 0.0,
+    "overclaim": 0.0
+  }
+}

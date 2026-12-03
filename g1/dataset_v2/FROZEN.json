@@ -1,0 +1,43 @@
+{
+  "version": "frozen_v2",
+  "frozen_at": "2026-11-16",
+  "seed": 20261116,
+  "counts": {
+    "instances": 128,
+    "quarantined": 0,
+    "families": 16,
+    "contracts_covered": 16,
+    "agree": 128,
+    "train": 96,
+    "test": 32,
+    "exact_eqacc": 0.016,
+    "wrong_contract": 0.344,
+    "fir": 0.446,
+    "fnir": 0.0,
+    "mean_calls": 2.62,
+    "status": {
+      "IDENTIFIABLE": 192,
+      "STRUCTURAL": 192,
+      "SAFETY": 64,
+      "BUDGET": 64
+    }
+  },
+  "review": {
+    "items": 16,
+    "reviewers": 2,
+    "A_exact": 16,
+    "B_exact": 14,
+    "kappa_idem": 0.778,
+    "followup_pending": [
+      "C00-4",
+      "C01-4"
+    ],
+    "note": "A confirms all 16; B abstained on 2 due to audit amount, not a label error"
+  },
+  "checksums": {
+    "instances.jsonl": "sha256:e3e3678094d3936be80502e3fd4f630cf474f4800ef402a047fda514c30458ad",
+    "labels.json": "sha256:6ae22c4236804d13330624fde75a596ff15fdf5407ddc1ba0c1655e1ff3812af",
+    "splits.json": "sha256:0ce79134825a47845b20c9f52bca71eb9782bdee859cae33555cb330efb1e294",
+    "report.json": "sha256:1b8e174bb63f466f301e5c552966d9266d771d5a3ec7ecfd71ce8819a6ec1b86"
+  }
+}

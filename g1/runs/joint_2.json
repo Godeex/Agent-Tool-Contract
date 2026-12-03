@@ -1,0 +1,1446 @@
+{
+  "run": "2",
+  "model": "qwen3:8b",
+  "rows": [
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "error"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 5,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "autocreate"
+      },
+      "pairwise_full": false,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "cap_full": true,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "error"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "error"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    },
+    {
+      "B": 8,
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "joint_optimal": true,
+      "cap_joint": {
+        "unit": "unknown",
+        "effect": "pending",
+        "idem": "unknown",
+        "missing": "unknown"
+      },
+      "cap_full": false,
+      "pairwise": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "pairwise_full": true,
+      "witness": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ]
+    }
+  ]
+}

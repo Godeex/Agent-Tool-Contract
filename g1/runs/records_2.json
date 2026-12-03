@@ -1,0 +1,1151 @@
+{
+  "run": "2",
+  "llm_prim": {
+    "accuracy": 0.3,
+    "fnir": 0.4,
+    "overclaim": 0.575,
+    "per_attr": {
+      "unit": 0.4,
+      "effect": 0.6,
+      "idem": 0.2,
+      "missing": 0.0
+    }
+  },
+  "cap_llm": {
+    "accuracy": 0.475,
+    "fnir": 0.525,
+    "overclaim": 0.0,
+    "per_attr": {
+      "unit": 0.6,
+      "effect": 0.3,
+      "idem": 0.0,
+      "missing": 1.0
+    }
+  },
+  "records": {
+    "llm_prim": [
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "BUDGET",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "BUDGET",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "BUDGET",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "BUDGET",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "on"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "on"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "on"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "on"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "SAFETY",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "BUDGET",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "BUDGET",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "SAFETY",
+        "true": "on",
+        "pred": "on"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "autocreate"
+      }
+    ],
+    "cap_llm": [
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "major"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "minor"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "IDENTIFIABLE",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "BUDGET",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "major",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "BUDGET",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "unit",
+        "label": "STRUCTURAL",
+        "true": "minor",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "pending"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "immediate"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "IDENTIFIABLE",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "BUDGET",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "immediate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "BUDGET",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "effect",
+        "label": "STRUCTURAL",
+        "true": "pending",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "IDENTIFIABLE",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "SAFETY",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "BUDGET",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "BUDGET",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "SAFETY",
+        "true": "on",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "idem",
+        "label": "STRUCTURAL",
+        "true": "off",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "error"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "error"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "error"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "error"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "autocreate",
+        "pred": "autocreate"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "error"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "IDENTIFIABLE",
+        "true": "error",
+        "pred": "error"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "autocreate",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      },
+      {
+        "task_id": null,
+        "attr": "missing",
+        "label": "SAFETY",
+        "true": "error",
+        "pred": "unknown"
+      }
+    ]
+  }
+}

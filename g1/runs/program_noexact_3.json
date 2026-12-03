@@ -1,0 +1,12 @@
+{
+  "run": "3",
+  "accuracy": 0.5,
+  "fnir": 0.075,
+  "overclaim": 0.6,
+  "per_attr": {
+    "unit": 0.4,
+    "effect": 0.6,
+    "idem": 0.6,
+    "missing": 0.4
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "totals": {
+    "pairs": 600,
+    "separable": 496,
+    "unidentifiable": 104,
+    "trees_checked": 7526,
+    "adaptivity_gap": 0,
+    "a1_mismatch": 0,
+    "a2_no_witness": 0,
+    "a4_violation": 0,
+    "a5_violation": 0
+  },
+  "ok": true,
+  "examples": []
+}

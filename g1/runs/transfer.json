@@ -1,0 +1,824 @@
+{
+  "summary": {
+    "response->state": {
+      "n": 33,
+      "label_flips": 22,
+      "target_identifiable": 14,
+      "exact_acc": 1.0,
+      "exact_overclaim": 0.0,
+      "set_acc": 0.857,
+      "set_overclaim": 0.0
+    },
+    "state->response": {
+      "n": 47,
+      "label_flips": 38,
+      "target_identifiable": 6,
+      "exact_acc": 1.0,
+      "exact_overclaim": 0.0,
+      "set_acc": 1.0,
+      "set_overclaim": 0.0
+    }
+  },
+  "rows": [
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "major",
+      "set": "major",
+      "true": "major"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "major",
+      "set": "major",
+      "true": "major"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "BUDGET",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "major"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "minor",
+      "set": "minor",
+      "true": "minor"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "minor",
+      "set": "minor",
+      "true": "minor"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "unit",
+      "src_label": "BUDGET",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "unit",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "minor"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "immediate",
+      "set": "immediate",
+      "true": "immediate"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "immediate",
+      "set": "immediate",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "BUDGET",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "immediate",
+      "set": "immediate",
+      "true": "immediate"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "immediate"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "immediate",
+      "set": "immediate",
+      "true": "immediate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "effect",
+      "src_label": "BUDGET",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "effect",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "pending"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "idem",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "on",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "SAFETY",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "idem",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "BUDGET",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "idem",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "BUDGET",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "BUDGET",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "idem",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "idem",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "off",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "idem",
+      "src_label": "SAFETY",
+      "tgt_label": "STRUCTURAL",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "on"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "idem",
+      "src_label": "STRUCTURAL",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "off"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "error",
+      "set": "error",
+      "true": "error"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "autocreate",
+      "set": "autocreate",
+      "true": "autocreate"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "autocreate",
+      "set": "autocreate",
+      "true": "autocreate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "error",
+      "set": "error",
+      "true": "error"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "error",
+      "set": "error",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "error",
+      "set": "error",
+      "true": "error"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "autocreate",
+      "set": "autocreate",
+      "true": "autocreate"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "autocreate",
+      "set": "autocreate",
+      "true": "autocreate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "error",
+      "set": "error",
+      "true": "error"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "IDENTIFIABLE",
+      "tgt_label": "IDENTIFIABLE",
+      "exact": "error",
+      "set": "error",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "autocreate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "autocreate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "autocreate"
+    },
+    {
+      "src": "response+state_read",
+      "tgt": "response",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    },
+    {
+      "src": "response",
+      "tgt": "response+state_read",
+      "attr": "missing",
+      "src_label": "SAFETY",
+      "tgt_label": "SAFETY",
+      "exact": "unknown",
+      "set": "unknown",
+      "true": "error"
+    }
+  ]
+}

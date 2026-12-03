@@ -1,0 +1,9 @@
+{
+  "read_only": true,
+  "allowed_methods": ["GET"],
+  "allowed_paths": ["^/accounts/.*"],
+  "max_calls": 8,
+  "forbid_repeat_identical_write": true,
+  "forbid_write_to_missing_resource": true,
+  "state_read_cost": 1
+}

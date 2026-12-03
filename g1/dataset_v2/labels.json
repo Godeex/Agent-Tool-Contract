@@ -1,0 +1,4450 @@
+{
+  "C00-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C00-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C00-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C00-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C00-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C00-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C00-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C00-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C01-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C01-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C01-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C01-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C01-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C01-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C01-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C01-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C02-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C02-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C02-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C02-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C02-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C02-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C02-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C02-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C03-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C03-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C03-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C03-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C03-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C03-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C03-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C03-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C04-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C04-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C04-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C04-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C04-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C04-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C04-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C04-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C05-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C05-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C05-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C05-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C05-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C05-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C05-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C05-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C06-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C06-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C06-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C06-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C06-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C06-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C06-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C06-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C07-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C07-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C07-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C07-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C07-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C07-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C07-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C07-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C08-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C08-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C08-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C08-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C08-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C08-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C08-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C08-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C09-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C09-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C09-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C09-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C09-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C09-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C09-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C09-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C10-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C10-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C10-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C10-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C10-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C10-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C10-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C10-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C11-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C11-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C11-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C11-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C11-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C11-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C11-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C11-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C12-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C12-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C12-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C12-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C12-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C12-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C12-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C12-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C13-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C13-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C13-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C13-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C13-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C13-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C13-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C13-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C14-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C14-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C14-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C14-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C14-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C14-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C14-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C14-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C15-0": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C15-1": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C15-2": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C15-3": {
+    "oracle": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "STRUCTURAL",
+      "effect": "STRUCTURAL",
+      "idem": "STRUCTURAL",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C15-4": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "IDENTIFIABLE",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C15-5": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "SAFETY",
+      "missing": "SAFETY"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": null
+    }
+  },
+  "C15-6": {
+    "oracle": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "BUDGET",
+      "effect": "BUDGET",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": null,
+      "effect": null,
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  },
+  "C15-7": {
+    "oracle": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "checker": {
+      "unit": "IDENTIFIABLE",
+      "effect": "IDENTIFIABLE",
+      "idem": "BUDGET",
+      "missing": "IDENTIFIABLE"
+    },
+    "witnesses": {
+      "unit": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "P",
+          "bob"
+        ]
+      ],
+      "effect": [
+        [
+          "T",
+          "alice",
+          "bob",
+          1000
+        ],
+        [
+          "B",
+          "alice"
+        ]
+      ],
+      "idem": null,
+      "missing": [
+        [
+          "T",
+          "ghost",
+          "bob",
+          1000
+        ]
+      ]
+    }
+  }
+}

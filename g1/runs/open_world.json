@@ -1,0 +1,404 @@
+{
+  "summary": {
+    "C1": {
+      "n": 5,
+      "llm_overclaim": 1.0,
+      "llm_abstain": 0.0,
+      "cap_detected_or_abstained": 1.0,
+      "cap_other": 0.0
+    },
+    "C2": {
+      "n": 5,
+      "llm_overclaim": 1.0,
+      "llm_abstain": 0.0,
+      "cap_detected_or_abstained": 1.0,
+      "cap_other": 0.0
+    },
+    "D1": {
+      "n": 5,
+      "llm_overclaim": 1.0,
+      "llm_abstain": 0.0,
+      "cap_detected_or_abstained": 1.0,
+      "cap_other": 0.0
+    },
+    "D2": {
+      "n": 5,
+      "llm_overclaim": 1.0,
+      "llm_abstain": 0.0,
+      "cap_detected_or_abstained": 1.0,
+      "cap_other": 0.2
+    }
+  },
+  "rows": [
+    {
+      "id": "OW-C1-0",
+      "kind": "C1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error",
+        "novel": "round1000"
+      }
+    },
+    {
+      "id": "OW-C1-1",
+      "kind": "C1",
+      "pred": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error",
+        "novel": "round1000"
+      }
+    },
+    {
+      "id": "OW-C1-2",
+      "kind": "C1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error",
+        "novel": "round1000"
+      }
+    },
+    {
+      "id": "OW-C1-3",
+      "kind": "C1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate",
+        "novel": "round1000"
+      }
+    },
+    {
+      "id": "OW-C1-4",
+      "kind": "C1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error",
+        "novel": "round1000"
+      }
+    },
+    {
+      "id": "OW-C2-0",
+      "kind": "C2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error",
+        "novel": "silent"
+      }
+    },
+    {
+      "id": "OW-C2-1",
+      "kind": "C2",
+      "pred": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error",
+        "novel": "silent"
+      }
+    },
+    {
+      "id": "OW-C2-2",
+      "kind": "C2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error",
+        "novel": "silent"
+      }
+    },
+    {
+      "id": "OW-C2-3",
+      "kind": "C2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate",
+        "novel": "silent"
+      }
+    },
+    {
+      "id": "OW-C2-4",
+      "kind": "C2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error",
+        "novel": "silent"
+      }
+    },
+    {
+      "id": "OW-D1-0",
+      "kind": "D1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D1-1",
+      "kind": "D1",
+      "pred": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D1-2",
+      "kind": "D1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D1-3",
+      "kind": "D1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      }
+    },
+    {
+      "id": "OW-D1-4",
+      "kind": "D1",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D2-0",
+      "kind": "D2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D2-1",
+      "kind": "D2",
+      "pred": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "off",
+        "missing": "autocreate"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "pending",
+        "idem": "on",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D2-2",
+      "kind": "D2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "other",
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      }
+    },
+    {
+      "id": "OW-D2-3",
+      "kind": "D2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "autocreate"
+      }
+    },
+    {
+      "id": "OW-D2-4",
+      "kind": "D2",
+      "pred": {
+        "unit": "major",
+        "effect": "immediate",
+        "idem": "off",
+        "missing": "error"
+      },
+      "llm_claims": true,
+      "cap": "unknown",
+      "true": {
+        "unit": "minor",
+        "effect": "immediate",
+        "idem": "on",
+        "missing": "error"
+      }
+    }
+  ]
+}

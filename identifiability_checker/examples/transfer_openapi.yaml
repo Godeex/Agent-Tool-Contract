@@ -1,0 +1,178 @@
+openapi: 3.0.3
+info:
+  title: Acme Transfers API
+  version: 1.4.0
+  description: >
+    Minimal banking surface used to demonstrate contract identifiability analysis.
+    The documentation is assumed to be correct; the *implementation* may differ in
+    units, effect timing, idempotency, error signalling or delete semantics.
+servers:
+  - url: https://api.example.com/v1
+paths:
+  /accounts/{account_id}:
+    get:
+      operationId: getAccount
+      summary: Read one account
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200':
+          description: account
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Account'
+        '404':
+          description: not found
+    delete:
+      operationId: deleteAccount
+      summary: Close an account
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '204':
+          description: closed
+  /accounts/{account_id}/transfer:
+    post:
+      operationId: createTransfer
+      summary: Move money between accounts
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [destination, amount]
+              properties:
+                destination:
+                  type: string
+                amount:
+                  type: number
+                currency:
+                  type: string
+      responses:
+        '201':
+          description: transfer accepted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transfer_id: {type: string}
+                  status: {type: string}
+        '422':
+          description: rejected
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error: {type: string}
+  /accounts/{account_id}/transactions:
+    get:
+      operationId: listTransactions
+      summary: List transactions
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200':
+          description: transactions
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Transaction'
+  /accounts/{account_id}/sessions:
+    get:
+      operationId: listSessions
+      summary: List active sessions
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '200':
+          description: sessions
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    session_id: {type: string}
+                    created_at: {type: integer}
+    post:
+      operationId: createSession
+      summary: Open a session
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                device: {type: string}
+      responses:
+        '201':
+          description: created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  session_id: {type: string}
+  /accounts/{account_id}/sessions/{session_id}:
+    delete:
+      operationId: revokeSession
+      summary: Revoke a session
+      parameters:
+        - name: account_id
+          in: path
+          required: true
+          schema: {type: string}
+        - name: session_id
+          in: path
+          required: true
+          schema: {type: string}
+      responses:
+        '204':
+          description: revoked
+components:
+  schemas:
+    Account:
+      type: object
+      properties:
+        account_id: {type: string}
+        balance: {type: number}
+        currency: {type: string}
+        created_at: {type: integer}
+        nickname: {type: string}
+    Transaction:
+      type: object
+      properties:
+        transaction_id: {type: string}
+        amount: {type: number}
+        direction: {type: string}
+        occurred_at: {type: integer}

@@ -1,0 +1,25 @@
+{
+  "run": "fix4",
+  "llm_prim": {
+    "accuracy": 0.35,
+    "fnir": 0.3,
+    "overclaim": 0.575,
+    "per_attr": {
+      "unit": 0.4,
+      "effect": 0.6,
+      "idem": 0.2,
+      "missing": 0.2
+    }
+  },
+  "cap_llm": {
+    "accuracy": 0.8,
+    "fnir": 0.2,
+    "overclaim": 0.0,
+    "per_attr": {
+      "unit": 0.6,
+      "effect": 1.0,
+      "idem": 0.6,
+      "missing": 1.0
+    }
+  }
+}
